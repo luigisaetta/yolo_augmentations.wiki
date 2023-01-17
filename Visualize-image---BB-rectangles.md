@@ -12,7 +12,7 @@ def show_image_and_bbs(img, list_bb):
     for i, bb in enumerate(list_bb):
         l, r, t, b = yolo_to_cv2(bb, dh, dw)
 
-        # we show only the global BB in red to avoid messing the image
+        # we show only the last in red to avoid messing the image
         if i == n_boxes - 1:
             color = (255, 0, 0)  # red
             tickness = 2
